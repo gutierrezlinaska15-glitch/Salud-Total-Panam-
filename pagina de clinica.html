@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Salud Total Panamá</title>
+</head>
+<body>
+
+    <header>
+        <h1>Clínica Salud Total Panamá</h1>
+        <p>Bienvenido a nuestro sistema de atención médica en línea</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#citas">Agendar Citas</a></li>
+            <li><a href="#doctores">Disponibilidad de Doctores</a></li>
+            <li><a href="#cancelar">Cancelar/Reprogramar</a></li>
+            <li><a href="#pacientes">Control de Pacientes</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <!-- AGENDAR CITAS -->
+    <section id="citas">
+        <h2>Agendar Cita Médica</h2>
+        <form>
+            <label>Nombre del paciente:</label><br>
+            <input type="text" name="nombre"><br><br>
+
+            <label>Cédula:</label><br>
+            <input type="text" name="cedula"><br><br>
+
+            <label>Especialidad:</label><br>
+            <select>
+                <option>Medicina General</option>
+                <option>Pediatría</option>
+                <option>Ginecología</option>
+                <option>Cardiología</option>
+            </select><br><br>
+
+            <label>Fecha:</label><br>
+            <input type="date"><br><br>
+
+            <label>Hora:</label><br>
+            <input type="time"><br><br>
+
+            <input type="submit" value="Agendar Cita">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- DISPONIBILIDAD DE DOCTORES -->
+    <section id="doctores">
+        <h2>Disponibilidad de Doctores</h2>
+        <table border="1">
+            <tr>
+                <th>Doctor</th>
+                <th>Especialidad</th>
+                <th>Horario</th>
+            </tr>
+            <tr>
+                <td>Dr. Juan Pérez</td>
+                <td>Medicina General</td>
+                <td>Lunes a Viernes 8:00am - 2:00pm</td>
+            </tr>
+            <tr>
+                <td>Dra. María Gómez</td>
+                <td>Pediatría</td>
+                <td>Lunes a Viernes 10:00am - 4:00pm</td>
+            </tr>
+            <tr>
+                <td>Dr. Carlos Rodríguez</td>
+                <td>Cardiología</td>
+                <td>Martes y Jueves 9:00am - 1:00pm</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- CANCELAR O REPROGRAMAR -->
+    <section id="cancelar">
+        <h2>Cancelar o Reprogramar Cita</h2>
+        <form>
+            <label>Número de cita:</label><br>
+            <input type="text"><br><br>
+
+            <label>Acción:</label><br>
+            <select>
+                <option>Cancelar</option>
+                <option>Reprogramar</option>
+            </select><br><br>
+
+            <label>Nueva fecha (si aplica):</label><br>
+            <input type="date"><br><br>
+
+            <input type="submit" value="Procesar">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- CONTROL DE PACIENTES -->
+    <section id="pacientes">
+        <h2>Control Digital de Pacientes</h2>
+        <table border="1">
+            <tr>
+                <th>Nombre</th>
+                <th>Cédula</th>
+                <th>Edad</th>
+                <th>Última visita</th>
+            </tr>
+            <tr>
+                <td>Ana López</td>
+                <td>8-123-456</td>
+                <td>30</td>
+                <td>2026-03-20</td>
+            </tr>
+            <tr>
+                <td>Luis Martínez</td>
+                <td>8-789-012</td>
+                <td>45</td>
+                <td>2026-04-10</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Clínica Salud Total Panamá</p>
+    </footer>
+
+</body>
+</html>
